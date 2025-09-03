@@ -1,0 +1,2342 @@
+[
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "NAASAR",
+    "Value": 644
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SHABEER",
+    "Value": 488
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SALEESH",
+    "Value": 516
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SHIYAS",
+    "Value": 560
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "TOTAL",
+    "Value": 2208
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "NAASAR",
+    "Value": 517
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SHABEER",
+    "Value": 310
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SALEESH",
+    "Value": 354
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SHIYAS",
+    "Value": 444
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "TOTAL",
+    "Value": 1625
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "NAASAR",
+    "Value": 197
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SHABEER",
+    "Value": 90
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SALEESH",
+    "Value": 147
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SHIYAS",
+    "Value": 103
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "TOTAL",
+    "Value": 537
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "NAASAR",
+    "Value": 0.381044487
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SHABEER",
+    "Value": 0.290322581
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SALEESH",
+    "Value": 0.415254237
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SHIYAS",
+    "Value": 0.231981982
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "TOTAL",
+    "Value": 0.330461538
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "NAASAR",
+    "Value": 2485
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SHABEER",
+    "Value": 951
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SALEESH",
+    "Value": 1726
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SHIYAS",
+    "Value": 857
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "TOTAL",
+    "Value": 6019
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "NAASAR",
+    "Value": 424
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SHABEER",
+    "Value": 192
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SALEESH",
+    "Value": 191
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SHIYAS",
+    "Value": 201
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "TOTAL",
+    "Value": 1008
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "NAASAR",
+    "Value": 147
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SHABEER",
+    "Value": 62
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SALEESH",
+    "Value": 94
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SHIYAS",
+    "Value": 77
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "TOTAL",
+    "Value": 380
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "NAASAR",
+    "Value": 142
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SHABEER",
+    "Value": 60
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SALEESH",
+    "Value": 57
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SHIYAS",
+    "Value": 67
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "TOTAL",
+    "Value": 326
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "NAASAR",
+    "Value": 58
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SHABEER",
+    "Value": 31
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SALEESH",
+    "Value": 22
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SHIYAS",
+    "Value": 30
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "TOTAL",
+    "Value": 141
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "NAASAR",
+    "Value": 22
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SHABEER",
+    "Value": 33
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SALEESH",
+    "Value": 14
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SHIYAS",
+    "Value": 17
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "TOTAL",
+    "Value": 86
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "NAASAR",
+    "Value": 55
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SHABEER",
+    "Value": 6
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SALEESH",
+    "Value": 4
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SHIYAS",
+    "Value": 10
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "TOTAL",
+    "Value": 75
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till May",
+    "Attribute": "NAASAR",
+    "Value": 318
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till May",
+    "Attribute": "SHABEER",
+    "Value": 152
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till May",
+    "Attribute": "SALEESH",
+    "Value": 145
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till May",
+    "Attribute": "SHIYAS",
+    "Value": 164
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till May",
+    "Attribute": "TOTAL",
+    "Value": 779
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "NAASAR",
+    "Value": 0.615087041
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SHABEER",
+    "Value": 0.490322581
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SALEESH",
+    "Value": 0.40960452
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SHIYAS",
+    "Value": 0.369369369
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "TOTAL",
+    "Value": 0.479384615
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "NAASAR",
+    "Value": 0.412859279
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SHABEER",
+    "Value": 0.157999668
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SALEESH",
+    "Value": 0.286758598
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SHIYAS",
+    "Value": 0.142382456
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "TOTAL",
+    "Value": 1
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "NAASAR",
+    "Value": 0.420634921
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SHABEER",
+    "Value": 0.19047619
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SALEESH",
+    "Value": 0.189484127
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SHIYAS",
+    "Value": 0.199404762
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "TOTAL",
+    "Value": 1
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "NAASAR",
+    "Value": 197
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SHABEER",
+    "Value": 90
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SALEESH",
+    "Value": 147
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SHIYAS",
+    "Value": 103
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "TOTAL",
+    "Value": 537
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "NAASAR",
+    "Value": 63
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SHABEER",
+    "Value": 25
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SALEESH",
+    "Value": 60
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SHIYAS",
+    "Value": 45
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "TOTAL",
+    "Value": 193
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "NAASAR",
+    "Value": 134
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SHABEER",
+    "Value": 65
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SALEESH",
+    "Value": 87
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SHIYAS",
+    "Value": 58
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "TOTAL",
+    "Value": 344
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "NAASAR",
+    "Value": 41
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SHABEER",
+    "Value": 19
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SALEESH",
+    "Value": 15
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SHIYAS",
+    "Value": 35
+  },
+  {
+    "Date": "5/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "TOTAL",
+    "Value": 110
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "NAASAR",
+    "Value": ""
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "SHABEER",
+    "Value": ""
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "SALEESH",
+    "Value": ""
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "SHIYAS",
+    "Value": ""
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "TOTAL",
+    "Value": ""
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "NAASAR",
+    "Value": 645
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SHABEER",
+    "Value": 489
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SALEESH",
+    "Value": 524
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SHIYAS",
+    "Value": 561
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "TOTAL",
+    "Value": 2219
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "NAASAR",
+    "Value": 516
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SHABEER",
+    "Value": 310
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SALEESH",
+    "Value": 363
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SHIYAS",
+    "Value": 445
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "TOTAL",
+    "Value": 1634
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "NAASAR",
+    "Value": 209
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SHABEER",
+    "Value": 99
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SALEESH",
+    "Value": 157
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SHIYAS",
+    "Value": 111
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "TOTAL",
+    "Value": 576
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "NAASAR",
+    "Value": 0.40503876
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SHABEER",
+    "Value": 0.319354839
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SALEESH",
+    "Value": 0.432506887
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SHIYAS",
+    "Value": 0.249438202
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "TOTAL",
+    "Value": 0.35250918
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "NAASAR",
+    "Value": 1793
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SHABEER",
+    "Value": 815
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SALEESH",
+    "Value": 1573
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SHIYAS",
+    "Value": 762
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "TOTAL",
+    "Value": 4943
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "NAASAR",
+    "Value": 516
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SHABEER",
+    "Value": 285
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SALEESH",
+    "Value": 322
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SHIYAS",
+    "Value": 284
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "TOTAL",
+    "Value": 1407
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "NAASAR",
+    "Value": 163
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SHABEER",
+    "Value": 79
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SALEESH",
+    "Value": 122
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SHIYAS",
+    "Value": 94
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "TOTAL",
+    "Value": 458
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "NAASAR",
+    "Value": 184
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SHABEER",
+    "Value": 96
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SALEESH",
+    "Value": 109
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SHIYAS",
+    "Value": 93
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "TOTAL",
+    "Value": 482
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "NAASAR",
+    "Value": 66
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SHABEER",
+    "Value": 42
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SALEESH",
+    "Value": 35
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SHIYAS",
+    "Value": 47
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "TOTAL",
+    "Value": 190
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "NAASAR",
+    "Value": 22
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SHABEER",
+    "Value": 43
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SALEESH",
+    "Value": 29
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SHIYAS",
+    "Value": 26
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "TOTAL",
+    "Value": 120
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "NAASAR",
+    "Value": 81
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SHABEER",
+    "Value": 25
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SALEESH",
+    "Value": 27
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SHIYAS",
+    "Value": 24
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "TOTAL",
+    "Value": 157
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "NAASAR",
+    "Value": 375
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "SHABEER",
+    "Value": 208
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "SALEESH",
+    "Value": 226
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "SHIYAS",
+    "Value": 216
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "TOTAL",
+    "Value": 1025
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "NAASAR",
+    "Value": 0.726744186
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SHABEER",
+    "Value": 0.670967742
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SALEESH",
+    "Value": 0.622589532
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SHIYAS",
+    "Value": 0.485393258
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "TOTAL",
+    "Value": 0.627294982
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "NAASAR",
+    "Value": 0.362735181
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SHABEER",
+    "Value": 0.164879628
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SALEESH",
+    "Value": 0.318227797
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SHIYAS",
+    "Value": 0.154157394
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "TOTAL",
+    "Value": 1
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "NAASAR",
+    "Value": 0.36673774
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SHABEER",
+    "Value": 0.202558635
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SALEESH",
+    "Value": 0.228855721
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SHIYAS",
+    "Value": 0.201847903
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "TOTAL",
+    "Value": 1
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "NAASAR",
+    "Value": 209
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SHABEER",
+    "Value": 99
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SALEESH",
+    "Value": 157
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SHIYAS",
+    "Value": 111
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "TOTAL",
+    "Value": 576
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "NAASAR",
+    "Value": 68
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SHABEER",
+    "Value": 27
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SALEESH",
+    "Value": 46
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SHIYAS",
+    "Value": 41
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "TOTAL",
+    "Value": 182
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "NAASAR",
+    "Value": 141
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SHABEER",
+    "Value": 72
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SALEESH",
+    "Value": 111
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SHIYAS",
+    "Value": 70
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "TOTAL",
+    "Value": 394
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "NAASAR",
+    "Value": 55
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SHABEER",
+    "Value": 18
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SALEESH",
+    "Value": 38
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SHIYAS",
+    "Value": 32
+  },
+  {
+    "Date": "6/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "TOTAL",
+    "Value": 143
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "NAASAR",
+    "Value": ""
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "SHABEER",
+    "Value": ""
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "SALEESH",
+    "Value": ""
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "SHIYAS",
+    "Value": ""
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Basmati Rice - Sales Summary",
+    "Attribute": "TOTAL",
+    "Value": ""
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "NAASAR",
+    "Value": 652
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SHABEER",
+    "Value": 497
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SALEESH",
+    "Value": 541
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SHIYAS",
+    "Value": 566
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "TOTAL",
+    "Value": 2256
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "NAASAR",
+    "Value": 523
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SHABEER",
+    "Value": 382
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SALEESH",
+    "Value": 318
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SHIYAS",
+    "Value": 449
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "TOTAL",
+    "Value": 1672
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "NAASAR",
+    "Value": 215
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SHABEER",
+    "Value": 108
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SALEESH",
+    "Value": 149
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SHIYAS",
+    "Value": 115
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "TOTAL",
+    "Value": 587
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "NAASAR",
+    "Value": 0.411089866
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SHABEER",
+    "Value": 0.282722513
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SALEESH",
+    "Value": 0.468553459
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SHIYAS",
+    "Value": 0.256124722
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "TOTAL",
+    "Value": 0.351076555
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "NAASAR",
+    "Value": 1715
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SHABEER",
+    "Value": 980
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SALEESH",
+    "Value": 1703
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SHIYAS",
+    "Value": 563
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "TOTAL",
+    "Value": 4961
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "NAASAR",
+    "Value": 659
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SHABEER",
+    "Value": 387
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SALEESH",
+    "Value": 407
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SHIYAS",
+    "Value": 382
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "TOTAL",
+    "Value": 1835
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "NAASAR",
+    "Value": 193
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SHABEER",
+    "Value": 119
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SALEESH",
+    "Value": 154
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SHIYAS",
+    "Value": 117
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "TOTAL",
+    "Value": 583
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "NAASAR",
+    "Value": 231
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SHABEER",
+    "Value": 125
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SALEESH",
+    "Value": 134
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SHIYAS",
+    "Value": 136
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "TOTAL",
+    "Value": 626
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "NAASAR",
+    "Value": 80
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SHABEER",
+    "Value": 46
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SALEESH",
+    "Value": 40
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SHIYAS",
+    "Value": 56
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "TOTAL",
+    "Value": 222
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "NAASAR",
+    "Value": 40
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SHABEER",
+    "Value": 59
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SALEESH",
+    "Value": 41
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SHIYAS",
+    "Value": 35
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "TOTAL",
+    "Value": 175
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "NAASAR",
+    "Value": 115
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SHABEER",
+    "Value": 38
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SALEESH",
+    "Value": 38
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SHIYAS",
+    "Value": 38
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "TOTAL",
+    "Value": 229
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "NAASAR",
+    "Value": 455
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "SHABEER",
+    "Value": 274
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "SALEESH",
+    "Value": 280
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "SHIYAS",
+    "Value": 276
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "TOTAL",
+    "Value": 1285
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "NAASAR",
+    "Value": 0.86998088
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SHABEER",
+    "Value": 0.717277487
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SALEESH",
+    "Value": 0.880503145
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SHIYAS",
+    "Value": 0.614699332
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "TOTAL",
+    "Value": 0.76854067
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "NAASAR",
+    "Value": 0.345696432
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SHABEER",
+    "Value": 0.197540818
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SALEESH",
+    "Value": 0.343277565
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SHIYAS",
+    "Value": 0.113485184
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "TOTAL",
+    "Value": 1
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "NAASAR",
+    "Value": 0.359128065
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SHABEER",
+    "Value": 0.210899183
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SALEESH",
+    "Value": 0.221798365
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SHIYAS",
+    "Value": 0.208174387
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "TOTAL",
+    "Value": 1
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "NAASAR",
+    "Value": 215
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SHABEER",
+    "Value": 108
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SALEESH",
+    "Value": 149
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SHIYAS",
+    "Value": 115
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "TOTAL",
+    "Value": 587
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "NAASAR",
+    "Value": 57
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SHABEER",
+    "Value": 40
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SALEESH",
+    "Value": 26
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SHIYAS",
+    "Value": 42
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "TOTAL",
+    "Value": 165
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "NAASAR",
+    "Value": 158
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SHABEER",
+    "Value": 68
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SALEESH",
+    "Value": 123
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SHIYAS",
+    "Value": 73
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "TOTAL",
+    "Value": 422
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "NAASAR",
+    "Value": 51
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SHABEER",
+    "Value": 35
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SALEESH",
+    "Value": 34
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SHIYAS",
+    "Value": 34
+  },
+  {
+    "Date": "7/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "TOTAL",
+    "Value": 154
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "NAASAR",
+    "Value": 886
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SHABEER",
+    "Value": 693
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SALEESH",
+    "Value": 715
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total No. of Customers",
+    "Attribute": "TOTAL",
+    "Value": 2294
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "NAASAR",
+    "Value": 722
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SHABEER",
+    "Value": 484
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SALEESH",
+    "Value": 525
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No of Rice Customers",
+    "Attribute": "TOTAL",
+    "Value": 1731
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "NAASAR",
+    "Value": 268
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SHABEER",
+    "Value": 171
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SALEESH",
+    "Value": 183
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "No. of billed customers",
+    "Attribute": "TOTAL",
+    "Value": 560
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "NAASAR",
+    "Value": 0.37
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SHABEER",
+    "Value": 0.35
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SALEESH",
+    "Value": 0.35
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "SHIYAS",
+    "Value": 0.0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Numeric Distribution (Rice Category)",
+    "Attribute": "TOTAL",
+    "Value": 0.36
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "NAASAR",
+    "Value": 2157
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SHABEER",
+    "Value": 1658
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SALEESH",
+    "Value": 1950
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Bags Sold",
+    "Attribute": "TOTAL",
+    "Value": 5765
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "NAASAR",
+    "Value": 849
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SHABEER",
+    "Value": 508
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SALEESH",
+    "Value": 532
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Samples Given (All varieties)",
+    "Attribute": "TOTAL",
+    "Value": 1889
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "NAASAR",
+    "Value": 239
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SHABEER",
+    "Value": 150
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SALEESH",
+    "Value": 206
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Premium",
+    "Attribute": "TOTAL",
+    "Value": 595
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "NAASAR",
+    "Value": 293
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SHABEER",
+    "Value": 177
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SALEESH",
+    "Value": 176
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Select",
+    "Attribute": "TOTAL",
+    "Value": 646
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "NAASAR",
+    "Value": 113
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SHABEER",
+    "Value": 64
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SALEESH",
+    "Value": 49
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Everyday",
+    "Attribute": "TOTAL",
+    "Value": 226
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "NAASAR",
+    "Value": 64
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SHABEER",
+    "Value": 71
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SALEESH",
+    "Value": 50
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sella",
+    "Attribute": "TOTAL",
+    "Value": 185
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "NAASAR",
+    "Value": 140
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SHABEER",
+    "Value": 46
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SALEESH",
+    "Value": 51
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sonamasoori",
+    "Attribute": "TOTAL",
+    "Value": 237
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "NAASAR",
+    "Value": 586
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "SHABEER",
+    "Value": 363
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "SALEESH",
+    "Value": 373
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Cumulative no of Customers Sampled Till June",
+    "Attribute": "TOTAL",
+    "Value": 1322
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "NAASAR",
+    "Value": 0.81
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SHABEER",
+    "Value": 0.75
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SALEESH",
+    "Value": 0.71
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "SHIYAS",
+    "Value": 0.0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Reach %",
+    "Attribute": "TOTAL",
+    "Value": 0.76
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "NAASAR",
+    "Value": 0.37
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SHABEER",
+    "Value": 0.29
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SALEESH",
+    "Value": 0.34
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "SHIYAS",
+    "Value": 0.0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sales Dispersion (Within Supervisors)",
+    "Attribute": "TOTAL",
+    "Value": 1.0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "NAASAR",
+    "Value": 0.45
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SHABEER",
+    "Value": 0.27
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SALEESH",
+    "Value": 0.28
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "SHIYAS",
+    "Value": 0.0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Sampling Dispersion (Within Supervisors)",
+    "Attribute": "TOTAL",
+    "Value": 1.0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "NAASAR",
+    "Value": 886
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SHABEER",
+    "Value": 693
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SALEESH",
+    "Value": 715
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Total Customers",
+    "Attribute": "TOTAL",
+    "Value": 2294
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "NAASAR",
+    "Value": 56
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SHABEER",
+    "Value": 57
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SALEESH",
+    "Value": 31
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "New Customers",
+    "Attribute": "TOTAL",
+    "Value": 144
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "NAASAR",
+    "Value": 180
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SHABEER",
+    "Value": 100
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SALEESH",
+    "Value": 136
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Repeat Customers",
+    "Attribute": "TOTAL",
+    "Value": 416
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "NAASAR",
+    "Value": 88
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SHABEER",
+    "Value": 40
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SALEESH",
+    "Value": 44
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "SHIYAS",
+    "Value": 0
+  },
+  {
+    "Date": "8/1/2025",
+    "Basmati Rice - Sales Summary": "Lapsers",
+    "Attribute": "TOTAL",
+    "Value": 172
+  }
+]
